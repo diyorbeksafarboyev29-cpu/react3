@@ -1,6 +1,6 @@
 import TableRow from "./TableRow";
 
-export default function Table({ users, onEdit, onDelete }) {
+export default function Table({ users, onDelete }) {
   if (users.length === 0) {
     return <p className="empty">Foydalanuvchilar yo'q</p>;
   }
@@ -8,12 +8,7 @@ export default function Table({ users, onEdit, onDelete }) {
   return (
     <div className="cards">
       {users.map((user) => (
-        <TableRow
-          key={user.id}
-          user={user}
-          onEdit={onEdit}
-          onDelete={onDelete}
-        />
+        <TableRow key={user.id} user={user} onDelete={onDelete} />
       ))}
     </div>
   );

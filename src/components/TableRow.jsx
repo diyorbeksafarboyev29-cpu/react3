@@ -1,4 +1,4 @@
-export default function TableRow({ user, onEdit, onDelete }) {
+export default function TableRow({ user, onDelete }) {
   return (
     <div className="card">
       <img src={user.image} alt={user.name} />
@@ -9,9 +9,6 @@ export default function TableRow({ user, onEdit, onDelete }) {
       <p className="age">{user.age} yosh</p>
 
       <div className="actions">
-        <button className="btn edit" onClick={() => onEdit(user)}>
-          Tahrirlash
-        </button>
         <button className="btn delete" onClick={() => onDelete(user.id)}>
           O'chirish
         </button>
